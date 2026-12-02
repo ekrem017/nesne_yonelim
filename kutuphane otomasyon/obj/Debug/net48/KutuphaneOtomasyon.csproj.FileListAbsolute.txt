@@ -1,0 +1,10 @@
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\bin\Debug\net48\KutuphaneOtomasyon.exe.config
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\bin\Debug\net48\KutuphaneOtomasyon.exe
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\bin\Debug\net48\KutuphaneOtomasyon.pdb
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.csproj.AssemblyReference.cache
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.AssemblyInfoInputs.cache
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.AssemblyInfo.cs
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.csproj.CoreCompileInputs.cache
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.exe
+C:\Users\Marmara\Desktop\Yeni klasör\KutuphaneOtomasyon\obj\Debug\net48\KutuphaneOtomasyon.pdb
